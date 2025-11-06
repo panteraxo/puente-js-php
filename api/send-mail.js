@@ -1,6 +1,6 @@
 export default async function handler(req, res) {
   // Permitir CORS desde tu dominio
-  res.setHeader('Access-Control-Allow-Origin', 'https://podo-trenner.de');
+  res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
